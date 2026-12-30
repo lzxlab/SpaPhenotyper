@@ -1,0 +1,21 @@
+name: spaphenotyper
+channels:
+  - pytorch
+  - nvidia
+  - conda-forge
+  - nodefaults
+dependencies:
+  - python=3.11
+  - pip
+  - pytorch=2.5.1
+  - torchvision=0.20.1
+  - pytorch-cuda=12.1
+  - openslide
+  - openslide-python
+  - libvips
+  - pip:
+      - tiatoolbox==2.0.1
+      - scipy==1.17.1
+      - numpy==2.4.3
+      - pandas==3.0.1
+      - PyYAML==6.0.3
